@@ -7,8 +7,7 @@ function WeatherApp() {
     localStorage.getItem("lastCity") || "Colombo",
   );
   const [error, setError] = useState(null);
-  const API_KEY = process.env.REACT_APP_API_KEY;
-  const API_KEY = "eef1ef803b17dc99aab60c9e3366aa75";
+  const API_KEY = import.meta.env.VITE_API_KEY;
 
   useEffect(() => {
     localStorage.setItem("lastCity", city);
